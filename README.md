@@ -17,6 +17,12 @@ python main.py
 
 Choose **Run** to start the simulation. The world clock, day and weather controls change demand; the two route-test buttons place a highlighted vehicle on the road network. Select the same origin and destination when comparing modes. The optional original city-map image is not distributed here; the preview renders the road network and markers on a schematic background.
 
+## Simulation snapshot
+
+![CITYSWARM synthetic weekday traffic state](docs/simulation-snapshot.svg)
+
+This schematic is generated from the recovered simulator's actual state at Monday 07:50:30 after 30 one-second updates; it is not a UI screenshot or live city data.
+
 ## What it explores
 
 - 25 junctions, 47 road connections, 6 independent fixed-time traffic signals.
