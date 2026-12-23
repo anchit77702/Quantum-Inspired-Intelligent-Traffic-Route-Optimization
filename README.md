@@ -1,5 +1,7 @@
 # CITYSWARM — Traffic Routing & Prediction Simulator
 
+[Tagged release: v0.3-preview](https://github.com/anchit77702/Quantum-Inspired-Intelligent-Traffic-Route-Optimization/releases/tag/v0.3-preview) — Download the recovered Python simulation source.
+
 **Constraint-Driven Algorithmic Traffic Prediction** | Python · Tkinter · Pillow
 
 A synthetic-city research prototype exploring intelligent traffic routing, developed in the context of the team's Smart India Hackathon problem SIH26137.
